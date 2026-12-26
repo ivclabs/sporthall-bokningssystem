@@ -36,7 +36,7 @@ def main():
                                 print("Du har bokat tiden!")
                                 save_bookings(BOOKINGS_FILE, bookings)
 
-                                sender_email = "get.tube.25@gmail.com"
+                                sender_email = "exempel@gmail.com"
                                 sender_password = "ueth maet lhio exfs"
                                 subject = "Din bokning – Sporthallen"
                                 body = (
